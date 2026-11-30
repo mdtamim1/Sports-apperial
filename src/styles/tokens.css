@@ -1,0 +1,22 @@
+:root {
+  --ink: #171718; /* primary charcoal ink */
+  --cream: #fffff3; /* warm gallery cream */
+  --cream-soft: #f4f4e6; /* soft section cream variation */
+  --ink-soft: #2a2a2c; /* hover on ink */
+  --line: rgba(23, 23, 24, 0.12); /* borders on cream */
+  --line-inv: rgba(255, 255, 243, 0.16); /* borders on ink */
+  --muted: #6b6b66; /* secondary text on cream */
+  --muted-inv: #b9b9ae; /* secondary text on ink */
+  --brand-rgb: 29 8 48;
+  --brand: #1d0830; /* primary royal plum */
+  --brand-deep-rgb: 18 4 31;
+  --brand-deep: #12041f; /* deep hover plum */
+  --brand-mid-rgb: 58 18 92;
+  --brand-mid: #3a125c; /* rich plum highlight */
+  --brand-accent-rgb: 139 92 246;
+  --brand-accent: #8b5cf6; /* luminous electric violet accent */
+  --brand-glow-rgb: 196 181 253;
+  --brand-glow: #c4b5fd; /* soft lavender shimmer */
+  --success: #2e7d5b;
+  --danger: #b3382c;
+}
