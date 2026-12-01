@@ -86,33 +86,33 @@ const MANIFESTO_PRESETS: Array<{ label: string; line1: string; line2: string }> 
 const DEFAULT_GALLERY_ITEMS: GalleryPreviewItem[] = [
   {
     id: 'gallery-1',
-    title: 'Aero-Flex Track',
-    image: '/images/products/track-jacket-obsidian-1.webp',
-    alt: `${BRAND.shortName} Aero-Flex Track Jacket`,
+    title: 'Apex Half-Zip Hoodie',
+    image: '/images/products/apex-hoodie-crimson.webp',
+    alt: `${BRAND.shortName} Apex Half-Zip Hoodie`,
   },
   {
     id: 'gallery-2',
-    title: 'Tech-Fleece Hoodie',
-    image: '/images/products/tech-fleece-hoodie-1.webp',
-    alt: `${BRAND.shortName} Tech-Fleece Hoodie`,
+    title: 'Velocity Cobalt Hoodie',
+    image: '/images/products/apex-hoodie-cobalt.webp',
+    alt: `${BRAND.shortName} Velocity Cobalt Hoodie`,
   },
   {
     id: 'gallery-3',
-    title: 'Velocity Joggers',
-    image: '/images/products/velocity-jogger-1.webp',
-    alt: `${BRAND.shortName} Velocity Joggers`,
+    title: 'Vanguard Olive Hoodie',
+    image: '/images/products/apex-hoodie-olive.webp',
+    alt: `${BRAND.shortName} Vanguard Olive Hoodie`,
   },
   {
     id: 'gallery-4',
-    title: 'Sprint Compression',
-    image: '/images/products/sprint-compression-1.webp',
-    alt: `${BRAND.shortName} Sprint Compression Tee`,
+    title: 'Stealth Obsidian Hoodie',
+    image: '/images/products/apex-hoodie-obsidian.webp',
+    alt: `${BRAND.shortName} Stealth Obsidian Hoodie`,
   },
   {
     id: 'gallery-5',
-    title: 'Matchday Jersey',
-    image: '/images/products/matchday-jersey-1.webp',
-    alt: `${BRAND.shortName} Matchday Kit`,
+    title: 'Crimson Raglan Hoodie',
+    image: '/images/products/crimson-raglan-hoodie.webp',
+    alt: `${BRAND.shortName} Crimson Raglan Hoodie`,
   },
 ];
 
@@ -460,8 +460,8 @@ export function SettingsFormClient({ initialSettings }: { initialSettings: SiteS
       {
         id: `gallery-${Date.now()}`,
         title: `Studio Look ${String(prev.length + 1).padStart(2, '0')}`,
-        image: '/images/products/track-jacket-obsidian-1.webp',
-        alt: `${BRAND.shortName} Athletic Look`,
+        image: '/images/products/apex-hoodie-crimson.webp',
+        alt: `${BRAND.shortName} Athletic Hoodie Look`,
       },
     ]);
   }

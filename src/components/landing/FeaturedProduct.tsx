@@ -62,9 +62,9 @@ export function FeaturedProduct({ initialProduct }: FeaturedProductProps) {
         colorHex: img.colorHex || null,
       }));
     return [
-      { id: '1', url: '/images/products/apex-track-front.webp', alt: `${BRAND.shortName} Front Profile`, colorHex: null },
-      { id: '2', url: '/images/products/apex-track-detail.webp', alt: `${BRAND.shortName} Texture Detail`, colorHex: null },
-      { id: '3', url: '/images/products/apex-track-full.webp', alt: `${BRAND.shortName} Silhouette`, colorHex: null },
+      { id: '1', url: '/images/products/apex-hoodie-crimson.webp', alt: `${BRAND.shortName} Front Profile`, colorHex: null },
+      { id: '2', url: '/images/products/apex-hoodie-detail.webp', alt: `${BRAND.shortName} Texture Detail`, colorHex: null },
+      { id: '3', url: '/images/products/apex-hoodie-full.webp', alt: `${BRAND.shortName} Silhouette`, colorHex: null },
     ];
   }, [initialProduct]);
 
@@ -89,7 +89,7 @@ export function FeaturedProduct({ initialProduct }: FeaturedProductProps) {
   const [touchStartX, setTouchStartX] = useState<number | null>(null);
   const [ripple, setRipple] = useState<{ x: number; y: number } | null>(null);
 
-  const productName = initialProduct?.name || 'GS Apex Pro Aero-Flex Track Jacket';
+  const productName = initialProduct?.name || 'GS Apex Pro Half-Zip Tech Hoodie';
   const productPrice = initialProduct?.price || 1650;
   const comparePrice = initialProduct?.comparePrice || 2200;
   const discountPercent = comparePrice

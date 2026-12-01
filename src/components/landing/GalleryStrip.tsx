@@ -15,19 +15,19 @@ const DEFAULT_GALLERY_ITEMS: GalleryPreviewItem[] = [
   {
     id: '1',
     title: 'Front View',
-    image: '/images/products/apex-track-front.webp',
+    image: '/images/products/apex-hoodie-crimson.webp',
     alt: `${BRAND.shortName} Front View`,
   },
   {
     id: '2',
     title: 'Texture & Detail',
-    image: '/images/products/apex-track-detail.webp',
+    image: '/images/products/apex-hoodie-detail.webp',
     alt: `${BRAND.shortName} Texture & Detail`,
   },
   {
     id: '3',
     title: 'Silhouette Fit',
-    image: '/images/products/apex-track-full.webp',
+    image: '/images/products/apex-hoodie-full.webp',
     alt: `${BRAND.shortName} Silhouette Fit`,
   },
 ];
