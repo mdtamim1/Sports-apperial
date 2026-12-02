@@ -60,10 +60,11 @@ export async function POST(request: NextRequest) {
     const objectKey = `${folder}/${filename}`;
 
     if (isR2Configured) {
-      const publicUrl = await uploadToR2(buffer, objectKey, file.type);
+      const result = await uploadToR2(buffer, objectKey, file.type);
       return NextResponse.json({
         success: true,
-        url: publicUrl,
+        url: result.url,
+        key: result.key,
         storage: 'r2',
       });
     }
